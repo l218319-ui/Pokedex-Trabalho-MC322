@@ -8,6 +8,7 @@
 plugins {
     // Apply the application plugin to add support for building a CLI application in Java.
     application
+    id("org.openjfx.javafxplugin") version "0.1.0"
 }
 
 repositories {
@@ -32,9 +33,14 @@ java {
     }
 }
 
+javafx {
+    version = "25"
+    modules = listOf("javafx.controls")
+}
+
 application {
     // Define the main class for the application.
-    mainClass = "org.example.App"
+    mainClass = "pokedex.ui.Main"
 }
 
 tasks.named<Test>("test") {
