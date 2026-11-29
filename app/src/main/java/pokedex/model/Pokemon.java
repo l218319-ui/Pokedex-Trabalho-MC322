@@ -1,4 +1,4 @@
-package pokedex.ui;
+package pokedex.model;
 
 public abstract class Pokemon {
 
