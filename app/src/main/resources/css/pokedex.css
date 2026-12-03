@@ -1,0 +1,239 @@
+/* Estilo inspirado na Pokédex clássica de 1997 */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.pokedex-shell {
+    -fx-background-color: #DC0A2D;
+    -fx-border-color: #8B0018;
+    -fx-border-width: 4;
+    -fx-padding: 16;
+}
+
+.pokedex-header {
+    -fx-background-color: #B50724;
+    -fx-background-radius: 12;
+    -fx-border-color: #7A0012;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+    -fx-padding: 10 16;
+}
+
+.pokedex-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.pokedex-subtitle {
+    -fx-text-fill: #FFD6DC;
+    -fx-font-size: 12px;
+}
+
+/* Lente azul superior e LEDs */
+.lens-outer {
+    -fx-fill: #FFFFFF;
+    -fx-stroke: #333333;
+    -fx-stroke-width: 2;
+}
+
+.lens-inner {
+    -fx-fill: radial-gradient(center 35% 35%, radius 65%, #80E5FF, #0077B6 70%, #023E8A);
+}
+
+.led-red    { -fx-fill: #FF1E1E; -fx-stroke: #660000; }
+.led-yellow { -fx-fill: #FFDE00; -fx-stroke: #806F00; }
+.led-green  { -fx-fill: #32CD32; -fx-stroke: #004D00; }
+
+/* Moldura cinza/branca da tela */
+.screen-bezel {
+    -fx-background-color: #E5E5E5;
+    -fx-background-radius: 12 12 12 28;
+    -fx-border-color: #555555;
+    -fx-border-width: 2;
+    -fx-border-radius: 12 12 12 28;
+    -fx-padding: 14;
+}
+
+.lcd-green {
+    -fx-background-color: #51AE5F;
+    -fx-background-radius: 6;
+    -fx-border-color: #1E4620;
+    -fx-border-width: 2;
+    -fx-border-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0B220D;
+}
+
+.lcd-dark {
+    -fx-background-color: #1A1C1E;
+    -fx-background-radius: 8;
+    -fx-border-color: #000000;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-padding: 12;
+}
+
+.lcd-dark-title {
+    -fx-text-fill: #58F29C;
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.lcd-dark-text {
+    -fx-text-fill: #D8F5E3;
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 13px;
+}
+
+/* Botões do Menu Principal (4 menus da proposta) */
+.menu-btn {
+    -fx-background-color: #2B2B2B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 6;
+    -fx-border-color: #111111;
+    -fx-border-radius: 6;
+    -fx-padding: 8 14;
+    -fx-cursor: hand;
+}
+
+.menu-btn:hover {
+    -fx-background-color: #444444;
+}
+
+.menu-btn-active {
+    -fx-background-color: #28AAFD;
+    -fx-text-fill: #002244;
+    -fx-border-color: #005599;
+}
+
+.menu-btn-active:hover {
+    -fx-background-color: #52BCFF;
+}
+
+.menu-btn-exit {
+    -fx-background-color: #7A0012;
+    -fx-border-color: #4A000B;
+}
+
+.menu-btn-exit:hover {
+    -fx-background-color: #9E0018;
+}
+
+/* Botões de Ação */
+.blue-btn {
+    -fx-background-color: linear-gradient(to bottom, #3BB9FF, #1E90FF);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-border-color: #0D4F8B;
+    -fx-border-radius: 5;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+
+.blue-btn:hover {
+    -fx-background-color: #63C8FF;
+}
+
+.green-btn {
+    -fx-background-color: #2E8B57;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-border-color: #1C5C38;
+    -fx-border-radius: 5;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+
+.green-btn:hover {
+    -fx-background-color: #3AA76D;
+}
+
+.danger-btn {
+    -fx-background-color: #B22222;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-border-color: #6B0F0F;
+    -fx-border-radius: 5;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #D43333;
+}
+
+.secondary-btn {
+    -fx-background-color: #555555;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 6 12;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #6E6E6E;
+}
+
+/* Cards e painéis auxiliares */
+.filter-bar {
+    -fx-background-color: #D4D4D4;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.summary-box {
+    -fx-background-color: #51AE5F;
+    -fx-background-radius: 8;
+    -fx-border-color: #1E4620;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-padding: 10 14;
+}
+
+.summary-title {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0B220D;
+}
+
+.summary-detail {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 12px;
+    -fx-text-fill: #123315;
+}
+
+.type-badge {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+    -fx-padding: 3 8;
+    -fx-background-radius: 10;
+}
+
+.error-label {
+    -fx-text-fill: #B20000;
+    -fx-font-weight: bold;
+}
+
+.success-label {
+    -fx-text-fill: #1B6E2D;
+    -fx-font-weight: bold;
+}
+
+.table-view {
+    -fx-background-radius: 6;
+    -fx-border-color: #999999;
+    -fx-border-radius: 6;
+}

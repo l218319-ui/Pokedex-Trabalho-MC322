@@ -1,0 +1,152 @@
+numero;nome;tipos;ataque;defesa;peso;altura;generos;descricao
+1;Bulbasaur;PLANTA|VENENO;49;49;6.9;0.7;MACHO|FEMEA;Uma semente estranha foi plantada em suas costas ao nascer. A planta brota e cresce junto com este Pokémon.
+2;Ivysaur;PLANTA|VENENO;62;63;13.0;1.0;MACHO|FEMEA;Quando o bulbo em suas costas cresce, ele parece perder a capacidade de ficar sobre as patas traseiras.
+3;Venusaur;PLANTA|VENENO;82;83;100.0;2.0;MACHO|FEMEA;A planta floresce quando absorve energia solar. Ele permanece em movimento para buscar a luz do sol.
+4;Charmander;FOGO;52;43;8.5;0.6;MACHO|FEMEA;Obviamente prefere lugares quentes. Quando chove, dizem que vapor sai da ponta de sua cauda.
+5;Charmeleon;FOGO;64;58;19.0;1.1;MACHO|FEMEA;Quando balança sua cauda em chamas, eleva a temperatura do ambiente a níveis insuportáveis.
+6;Charizard;FOGO|VOADOR;84;78;90.5;1.7;MACHO|FEMEA;Cospe fogo quente o suficiente para derreter pedregulhos. Pode causar incêndios florestais sem querer.
+7;Squirtle;AGUA;48;65;9.0;0.5;MACHO|FEMEA;Após o nascimento, suas costas incham e endurecem formando um casco. Espirra espuma com força pela boca.
+8;Wartortle;AGUA;63;80;22.5;1.0;MACHO|FEMEA;Frequentemente se esconde na água para caçar presas desatentas. Para nadar rápido, move suas orelhas para manter o equilíbrio.
+9;Blastoise;AGUA;83;100;85.5;1.6;MACHO|FEMEA;Um Pokémon brutal com jatos de água pressurizados no casco. Eles são usados para investidas em alta velocidade.
+10;Caterpie;INSETO;30;35;2.9;0.3;MACHO|FEMEA;Suas patas curtas possuem ventosas que lhe permitem escalar encostas e paredes incansavelmente.
+11;Metapod;INSETO;20;55;9.9;0.7;MACHO|FEMEA;Este Pokémon fica vulnerável a ataques enquanto sua casca está mole, expondo seu corpo fraco e sensível.
+12;Butterfree;INSETO|VOADOR;45;50;32.0;1.1;MACHO|FEMEA;Em batalha, bate as asas em alta velocidade para liberar uma poeira altamente tóxica no ar.
+13;Weedle;INSETO|VENENO;35;30;3.2;0.3;MACHO|FEMEA;Frequentemente encontrado em florestas comendo folhas. Possui um ferrão afiado e venenoso na cabeça.
+14;Kakuna;INSETO|VENENO;25;50;10.0;0.6;MACHO|FEMEA;Quase incapaz de se mover, este Pokémon só consegue endurecer sua casca para se proteger de predadores.
+15;Beedrill;INSETO|VENENO;90;40;29.5;1.0;MACHO|FEMEA;Voa em alta velocidade e ataca usando os grandes ferrões venenosos em suas patas dianteiras e cauda.
+16;Pidgey;NORMAL|VOADOR;45;40;1.8;0.3;MACHO|FEMEA;Muito comum em florestas e bosques. Bate as asas rente ao chão para levantar areia cegante.
+17;Pidgeotto;NORMAL|VOADOR;60;55;30.0;1.1;MACHO|FEMEA;Muito protetor de seu amplo território, este Pokémon bica ferozmente qualquer intruso.
+18;Pidgeot;NORMAL|VOADOR;80;75;39.5;1.5;MACHO|FEMEA;Ao caçar, desliza sobre a superfície da água em alta velocidade para capturar presas desatentas como Magikarp.
+19;Rattata;NORMAL;56;35;3.5;0.3;MACHO|FEMEA;Morde qualquer coisa quando ataca. Pequeno e muito rápido, é visto com frequência em diversos lugares.
+20;Raticate;NORMAL;81;60;18.5;0.7;MACHO|FEMEA;Usa seus bigodes para manter o equilíbrio. Aparentemente desacelera se eles forem cortados.
+21;Spearow;NORMAL|VOADOR;60;30;2.0;0.3;MACHO|FEMEA;Come insetos em áreas gramadas. Precisa bater suas asas curtas em alta velocidade para permanecer no ar.
+22;Fearow;NORMAL|VOADOR;90;65;38.0;1.2;MACHO|FEMEA;Com suas asas enormes e magníficas, consegue se manter no alto sem nunca precisar pousar para descansar.
+23;Ekans;VENENO;60;44;6.9;2.0;MACHO|FEMEA;Move-se silenciosa e furtivamente. Come ovos de pássaros, como Pidgey e Spearow, inteiros.
+24;Arbok;VENENO;85;69;65.0;3.5;MACHO|FEMEA;Há rumores de que as marcas ferozes de advertência em sua barriga variam de região para região.
+25;Pikachu;ELETRICO;55;40;6.0;0.4;MACHO|FEMEA;Quando vários destes Pokémon se reúnem, sua eletricidade pode se acumular e causar tempestades de raios.
+26;Raichu;ELETRICO;90;55;30.0;0.8;MACHO|FEMEA;Sua longa cauda serve como fio terra para protegê-lo de sua própria energia de alta voltagem.
+27;Sandshrew;TERRA;75;85;12.0;0.6;MACHO|FEMEA;Escava tocas profundas no subsolo em locais áridos longe da água. Só emerge para caçar alimento.
+28;Sandslash;TERRA;100;110;29.5;1.0;MACHO|FEMEA;Enrola-se em uma bola espinhosa quando ameaçado. Pode rolar enquanto enrolado para atacar ou escapar.
+29;Nidoran F;VENENO;47;52;7.0;0.4;FEMEA;Embora pequena, suas farpas venenosas tornam esta Pokémon perigosa. A fêmea possui chifres menores.
+30;Nidorina;VENENO;62;67;20.0;0.8;FEMEA;O chifre da fêmea desenvolve-se lentamente. Prefere ataques físicos como arranhar e morder.
+31;Nidoqueen;VENENO|TERRA;92;87;60.0;1.3;FEMEA;Suas escamas duras oferecem forte proteção. Usa seu corpo robusto para executar golpes poderosos.
+32;Nidoran M;VENENO;57;40;9.0;0.5;MACHO;Enrijece as orelhas para sentir o perigo. Quanto maiores os chifres, mais poderoso é o seu veneno.
+33;Nidorino;VENENO;72;57;19.5;0.9;MACHO;Um Pokémon agressivo e rápido para atacar. O chifre em sua cabeça secreta um veneno potente.
+34;Nidoking;VENENO|TERRA;102;77;62.0;1.4;MACHO;Usa sua cauda poderosa em batalha para esmagar, apertar e então quebrar os ossos da presa.
+35;Clefairy;NORMAL;45;48;7.5;0.6;MACHO|FEMEA;Seu apelo mágico e fofo tem muitos admiradores. É raro e encontrado apenas em certas áreas.
+36;Clefable;NORMAL;70;73;40.0;1.3;MACHO|FEMEA;Um Pokémon tímido que raramente é visto. Corre e se esconde no instante em que sente pessoas por perto.
+37;Vulpix;FOGO;41;40;9.9;0.6;MACHO|FEMEA;Ao nascer, possui apenas uma cauda. A cauda se divide a partir da ponta conforme ele envelhece.
+38;Ninetales;FOGO;76;75;19.9;1.1;MACHO|FEMEA;Muito inteligente e vingativo. Agarrar uma de suas muitas caudas pode resultar em uma maldição de mil anos.
+39;Jigglypuff;NORMAL;45;20;5.5;0.5;MACHO|FEMEA;Quando seus enormes olhos se iluminam, canta uma melodia misteriosamente calmante que embala os inimigos no sono.
+40;Wigglytuff;NORMAL;70;45;12.0;1.0;MACHO|FEMEA;Seu corpo é macio e elástico. Quando irritado, suga o ar e infla a si mesmo até um tamanho enorme.
+41;Zubat;VENENO|VOADOR;45;35;7.5;0.8;MACHO|FEMEA;Forma colônias em lugares eternamente escuros. Usa ondas ultrassônicas para identificar e se aproximar dos alvos.
+42;Golbat;VENENO|VOADOR;80;70;55.0;1.6;MACHO|FEMEA;Depois que ataca, não para de sugar a energia da vítima mesmo que fique pesado demais para voar.
+43;Oddish;PLANTA|VENENO;50;55;5.4;0.5;MACHO|FEMEA;Durante o dia, mantém o rosto enterrado no solo. À noite, vaga por aí semeando suas sementes.
+44;Gloom;PLANTA|VENENO;65;70;8.6;0.8;MACHO|FEMEA;O fluido que escorre de sua boca não é baba. É um néctar usado para atrair presas.
+45;Vileplume;PLANTA|VENENO;80;85;18.6;1.2;MACHO|FEMEA;Quanto maiores suas pétalas, mais pólen tóxico ela contém. Sua cabeça grande é pesada e difícil de sustentar.
+46;Paras;INSETO|PLANTA;70;55;5.4;0.3;MACHO|FEMEA;Escava o chão para sugar raízes de árvores. Os cogumelos em suas costas crescem retirando nutrientes do hospedeiro.
+47;Parasect;INSETO|PLANTA;95;80;29.5;1.0;MACHO|FEMEA;Um par hospedeiro-parasita no qual o cogumelo assumiu o controle do inseto. Prefere locais úmidos.
+48;Venonat;INSETO|VENENO;55;50;30.0;1.0;MACHO|FEMEA;Vive nas sombras de árvores altas onde come insetos. É atraído pela luz durante a noite.
+49;Venomoth;INSETO|VENENO;65;60;12.5;1.5;MACHO|FEMEA;As escamas poeirentas que cobrem suas asas são codificadas por cor para indicar o tipo de veneno que possui.
+50;Diglett;TERRA;55;25;0.8;0.2;MACHO|FEMEA;Vive cerca de um metro abaixo do solo, onde se alimenta de raízes. Às vezes aparece na superfície.
+51;Dugtrio;TERRA;80;50;33.3;0.7;MACHO|FEMEA;Um trio de Diglett. Provoca enormes terremotos ao cavar até cem quilômetros abaixo da terra.
+52;Meowth;NORMAL;45;35;4.2;0.4;MACHO|FEMEA;Adora objetos redondos. Vaga pelas ruas todas as noites procurando moedas perdidas.
+53;Persian;NORMAL;70;60;32.0;1.0;MACHO|FEMEA;Embora seu pelo tenha muitos admiradores, é difícil criá-lo como animal de estimação por causa de sua crueldade imprevisível.
+54;Psyduck;AGUA;52;48;19.6;0.8;MACHO|FEMEA;Enquanto embala os inimigos com seu olhar vago, este Pokémon astuto usa poderes psicocinéticos.
+55;Golduck;AGUA;82;78;76.6;1.7;MACHO|FEMEA;Frequentemente visto nadando com elegância nas margens de lagos. Muitas vezes é confundido com o monstro japonês Kappa.
+56;Mankey;LUTADOR;80;35;28.0;0.5;MACHO|FEMEA;Extremamente rápido para ficar furioso. Pode estar dócil em um momento e agitar-se com fúria no instante seguinte.
+57;Primeape;LUTADOR;105;60;32.0;1.0;MACHO|FEMEA;Sempre furioso e tenaz ao extremo. Não desiste de perseguir sua presa até capturá-la.
+58;Growlithe;FOGO;70;45;19.0;0.7;MACHO|FEMEA;Muito protetor de seu território. Late e morde para repelir intrusos de seu espaço.
+59;Arcanine;FOGO;110;80;155.0;1.9;MACHO|FEMEA;Um Pokémon admirado desde o passado por sua beleza. Corre agilmente como se tivesse asas.
+60;Poliwag;AGUA;50;40;12.4;0.6;MACHO|FEMEA;Suas patas recém-crescidas dificultam a caminhada. Parece preferir nadar em vez de tentar andar.
+61;Poliwhirl;AGUA;65;65;20.0;1.0;MACHO|FEMEA;Capaz de viver dentro ou fora da água. Em terra, sua constantemente para manter o corpo viscoso.
+62;Poliwrath;AGUA|LUTADOR;95;95;54.0;1.3;MACHO|FEMEA;Um nadador exímio tanto no nado crawl quanto no peito. Supera facilmente os melhores nadadores humanos.
+63;Abra;PSIQUICO;20;15;19.5;0.9;MACHO|FEMEA;Usando sua habilidade de ler mentes, identifica o perigo iminente e se teletransporta para um local seguro.
+64;Kadabra;PSIQUICO;35;30;56.5;1.3;MACHO|FEMEA;Emite ondas alfa especiais de seu corpo que provocam dores de cabeça em quem se aproxima demais.
+65;Alakazam;PSIQUICO;50;45;48.0;1.5;MACHO|FEMEA;Seu cérebro pode superar um supercomputador. Dizem que seu quociente de inteligência chega a cinco mil.
+66;Machop;LUTADOR;80;50;19.5;0.8;MACHO|FEMEA;Adora desenvolver seus músculos. Treina em todos os estilos de artes marciais para ficar ainda mais forte.
+67;Machoke;LUTADOR;100;70;70.5;1.5;MACHO|FEMEA;Seu corpo musculoso é tão poderoso que precisa usar um cinto controlador de força para regular seus movimentos.
+68;Machamp;LUTADOR;130;80;130.0;1.6;MACHO|FEMEA;Usando seus músculos pesados, desfere socos poderosos que podem enviar a vítima para além do horizonte.
+69;Bellsprout;PLANTA|VENENO;75;35;4.0;0.7;MACHO|FEMEA;Um Pokémon carnívoro que captura e come insetos. Usa suas raízes para absorver a umidade necessária.
+70;Weepinbell;PLANTA|VENENO;90;50;6.4;1.0;MACHO|FEMEA;Cospe pó venenoso para imobilizar o inimigo e depois finaliza com um jato de ácido.
+71;Victreebel;PLANTA|VENENO;105;65;15.5;1.7;MACHO|FEMEA;Dizem que vive em enormes colônias no fundo da selva, embora ninguém jamais tenha voltado de lá.
+72;Tentacool;AGUA|VENENO;40;35;45.5;0.9;MACHO|FEMEA;Flutua em mares rasos. Pescadores que os fisgam por acidente costumam ser punidos com seu ácido urticante.
+73;Tentacruel;AGUA|VENENO;70;65;55.0;1.6;MACHO|FEMEA;Os tentáculos normalmente ficam curtos. Na caça, estendem-se para enredar e imobilizar a presa.
+74;Geodude;PEDRA|TERRA;80;100;20.0;0.4;MACHO|FEMEA;Encontrado em campos e montanhas. Confundindo-o com pedregulhos, pessoas frequentemente pisam ou tropeçam nele.
+75;Graveler;PEDRA|TERRA;95;115;105.0;1.0;MACHO|FEMEA;Rola encostas abaixo para se locomover. Passa por cima de qualquer obstáculo sem diminuir a velocidade.
+76;Golem;PEDRA|TERRA;120;130;300.0;1.4;MACHO|FEMEA;Seu corpo semelhante a uma rocha é extremamente duro. Consegue suportar explosões de dinamite sem sofrer dano.
+77;Ponyta;FOGO;85;55;30.0;1.0;MACHO|FEMEA;Seus cascos são dez vezes mais duros que o diamante. Pode pisoteiar qualquer coisa até achatá-la em pouco tempo.
+78;Rapidash;FOGO;100;70;95.0;1.7;MACHO|FEMEA;Muito competitivo, este Pokémon persegue tudo o que se move rápido na esperança de apostar corrida.
+79;Slowpoke;AGUA|PSIQUICO;65;65;36.0;1.2;MACHO|FEMEA;Incrivelmente lento e distraído. Leva cinco segundos para sentir dor quando está sob ataque.
+80;Slowbro;AGUA|PSIQUICO;75;110;78.5;1.6;MACHO|FEMEA;O Shellder que se prendeu à cauda do Slowpoke se alimenta das sobras do hospedeiro.
+81;Magnemite;ELETRICO;35;70;6.0;0.3;SEM_GENERO;Usa antigravidade para permanecer suspenso. Aparece sem aviso e utiliza ataques elétricos.
+82;Magneton;ELETRICO;60;95;60.0;1.0;SEM_GENERO;Formado por vários Magnemite ligados entre si. Costuma aparecer quando surgem manchas solares.
+83;Farfetchd;NORMAL|VOADOR;65;55;15.0;0.8;MACHO|FEMEA;O ramo de cebolinha verde que carrega é sua arma. Ele o usa como uma espada de metal.
+84;Doduo;NORMAL|VOADOR;85;45;39.2;1.4;MACHO|FEMEA;Uma ave que compensa o voo ruim com sua velocidade incrível ao correr. Deixa pegadas gigantescas.
+85;Dodrio;NORMAL|VOADOR;110;70;85.2;1.8;MACHO|FEMEA;Usa seus três cérebros para executar planos complexos. Enquanto duas cabeças dormem, uma permanece acordada.
+86;Seel;AGUA;45;55;90.0;1.1;MACHO|FEMEA;O chifre saliente em sua cabeça é muito duro. É usado para quebrar espessas placas de gelo.
+87;Dewgong;AGUA|GELO;70;80;120.0;1.7;MACHO|FEMEA;Armazena energia térmica em seu corpo. Nada a uma velocidade constante de oito nós mesmo em águas geladas.
+88;Grimer;VENENO;80;50;30.0;0.9;MACHO|FEMEA;Aparece em áreas imundas. Prospera sugando lodo poluído despejado por fábricas.
+89;Muk;VENENO;105;75;30.0;1.2;MACHO|FEMEA;Coberto por uma lama espessa e repugnante. É tão tóxico que até suas pegadas contêm veneno.
+90;Shellder;AGUA;65;100;4.0;0.3;MACHO|FEMEA;Sua concha dura repele qualquer tipo de ataque. Fica vulnerável apenas quando sua concha está aberta.
+91;Cloyster;AGUA|GELO;95;180;132.5;1.5;MACHO|FEMEA;Quando atacado, dispara seus espinhos em rajadas rápidas. Suas entranhas nunca foram vistas.
+92;Gastly;FANTASMA|VENENO;35;30;0.1;1.3;MACHO|FEMEA;Quase invisível, este Pokémon gasoso envolve o alvo e o faz dormir sem aviso prévio.
+93;Haunter;FANTASMA|VENENO;50;45;0.1;1.6;MACHO|FEMEA;Por causa de sua capacidade de atravessar paredes sólidas, dizem que ele veio de outra dimensão.
+94;Gengar;FANTASMA|VENENO;65;60;40.5;1.5;MACHO|FEMEA;Sob a lua cheia, este Pokémon gosta de imitar as sombras das pessoas e rir do susto delas.
+95;Onix;PEDRA|TERRA;45;160;210.0;8.8;MACHO|FEMEA;À medida que cresce, as partes rochosas de seu corpo endurecem, tornando-se semelhantes a um diamante negro.
+96;Drowzee;PSIQUICO;48;45;32.4;1.0;MACHO|FEMEA;Faz seus inimigos dormirem e então devora seus sonhos. Ocasionalmente passa mal ao comer pesadelos.
+97;Hypno;PSIQUICO;73;70;75.6;1.6;MACHO|FEMEA;Quando trava o olhar com um inimigo, usa uma mistura de movimentos psíquicos como Hipnose e Confusão.
+98;Krabby;AGUA;105;90;6.5;0.4;MACHO|FEMEA;Suas pinças não são apenas armas poderosas, mas também servem de equilíbrio ao andar de lado.
+99;Kingler;AGUA;130;115;60.0;1.3;MACHO|FEMEA;A garra grande possui uma força de esmagamento de dez mil cavalos. Contudo, seu tamanho dificulta o uso.
+100;Voltorb;ELETRICO;30;50;10.4;0.5;SEM_GENERO;Geralmente encontrado em usinas de energia. Facilmente confundido com uma Pokébola, já deu choque em muitas pessoas.
+101;Electrode;ELETRICO;50;70;66.6;1.2;SEM_GENERO;Armazena energia elétrica sob pressão altíssima. Costuma explodir com pouca ou nenhuma provocação.
+102;Exeggcute;PLANTA|PSIQUICO;40;80;2.5;0.4;MACHO|FEMEA;Frequentemente confundido com ovos. Quando perturbados, juntam-se rapidamente e atacam em bando.
+103;Exeggutor;PLANTA|PSIQUICO;95;85;120.0;2.0;MACHO|FEMEA;Diz a lenda que, em raras ocasiões, uma de suas cabeças cai e continua vivendo como um Exeggcute.
+104;Cubone;TERRA;50;95;6.5;0.4;MACHO|FEMEA;Como nunca retira seu capacete de crânio, ninguém jamais viu o verdadeiro rosto deste Pokémon.
+105;Marowak;TERRA;80;110;45.0;1.0;MACHO|FEMEA;O osso que carrega é sua principal arma. Arremessa o osso com habilidade como um bumerangue para derrubar alvos.
+106;Hitmonlee;LUTADOR;120;53;49.8;1.5;MACHO;Quando está com pressa, suas pernas se alongam progressivamente. Corre suavemente com passadas largas e ágeis.
+107;Hitmonchan;LUTADOR;105;79;50.2;1.4;MACHO;Embora pareça não fazer nada, desfere socos em rajadas velozes impossíveis de acompanhar a olho nu.
+108;Lickitung;NORMAL;55;75;65.5;1.2;MACHO|FEMEA;Sua língua pode se estender como a de um camaleão. Deixa uma sensação de formigamento ao lamber os inimigos.
+109;Koffing;VENENO;65;95;1.0;0.6;MACHO|FEMEA;Como armazena vários tipos de gases tóxicos em seu corpo, está sujeito a explodir sem aviso.
+110;Weezing;VENENO;90;120;9.5;1.2;MACHO|FEMEA;Onde dois tipos de gases venenosos se encontram, dois Koffing podem se fundir em um Weezing ao longo de muitos anos.
+111;Rhyhorn;TERRA|PEDRA;85;95;115.0;1.0;MACHO|FEMEA;Seus ossos maciços são mil vezes mais duros que os humanos. Consegue arremessar um trailer pelos ares facilmente.
+112;Rhydon;TERRA|PEDRA;130;120;120.0;1.9;MACHO|FEMEA;Protegido por uma pele parecida com armadura, é capaz de viver em lava derretida a mais de dois mil graus.
+113;Chansey;NORMAL;5;5;34.6;1.1;FEMEA;Um Pokémon raro e difícil de capturar que dizem trazer felicidade a quem consegue pegá-lo.
+114;Tangela;PLANTA;55;115;35.0;1.0;MACHO|FEMEA;Todo o seu corpo é envolto por vinhas largas semelhantes a algas marinhas. As vinhas balançam quando caminha.
+115;Kangaskhan;NORMAL;95;80;80.0;2.2;FEMEA;O filhote raramente se aventura fora da bolsa protetora da mãe até completar três anos de idade.
+116;Horsea;AGUA;40;70;8.0;0.4;MACHO|FEMEA;Conhecido por abater insetos voadores com rajadas precisas de tinta a partir da superfície da água.
+117;Seadra;AGUA;65;95;25.0;1.2;MACHO|FEMEA;Capaz de nadar de costas agitando rapidamente suas nadadeiras peitorais em forma de asa e sua cauda robusta.
+118;Goldeen;AGUA;67;60;15.0;0.6;MACHO|FEMEA;Sua nadadeira caudal ondula como um vestido elegante, dando-lhe o apelido de Rainha das Águas.
+119;Seaking;AGUA;92;65;39.0;1.3;MACHO|FEMEA;No outono, durante a época de desova, podem ser vistos nadando com vigor contra a correnteza de rios e riachos.
+120;Staryu;AGUA;45;55;34.5;0.8;SEM_GENERO;Um Pokémon enigmático capaz de regenerar sem esforço qualquer apêndice perdido em batalha.
+121;Starmie;AGUA|PSIQUICO;75;85;80.0;1.1;SEM_GENERO;Seu núcleo central brilha com as sete cores do arco-íris. Algumas pessoas valorizam o núcleo como uma joia.
+122;Mr. Mime;PSIQUICO;45;65;54.5;1.3;MACHO|FEMEA;Se for interrompido enquanto faz mímica, ele dará tapas no agressor com suas mãos largas.
+123;Scyther;INSETO|VOADOR;110;80;56.0;1.5;MACHO|FEMEA;Com agilidade e velocidade de ninja, consegue criar a ilusão de que existem mais de um dele.
+124;Jynx;GELO|PSIQUICO;50;35;40.6;1.4;FEMEA;Balança os quadris de forma sedutora ao caminhar. Pode fazer as pessoas dançarem em sincronia com ela.
+125;Electabuzz;ELETRICO;83;57;30.0;1.1;MACHO|FEMEA;Normalmente encontrado perto de usinas elétricas, pode se afastar e causar grandes apagões nas cidades.
+126;Magmar;FOGO;95;57;44.5;1.3;MACHO|FEMEA;Seu corpo sempre arde com um brilho alaranjado que lhe permite se esconder perfeitamente entre as chamas.
+127;Pinsir;INSETO;125;100;55.0;1.5;MACHO|FEMEA;Se não conseguir esmagar a vítima com suas pinças, ele a gira e a arremessa para longe com força.
+128;Tauros;NORMAL;100;95;88.4;1.4;MACHO;Quando mira em um inimigo, investe furiosamente enquanto chicoteia o próprio corpo com suas longas caudas.
+129;Magikarp;AGUA;10;55;10.0;0.9;MACHO|FEMEA;No passado distante, era um pouco mais forte do que os descendentes terrivelmente fracos que existem hoje.
+130;Gyarados;AGUA|VOADOR;125;79;235.0;6.5;MACHO|FEMEA;Raramente visto na natureza. Enorme e feroz, é capaz de destruir cidades inteiras em um acesso de fúria.
+131;Lapras;AGUA|GELO;85;80;220.0;2.5;MACHO|FEMEA;Um Pokémon caçado quase até a extinção. Consegue transportar pessoas sobre a água com facilidade.
+132;Ditto;NORMAL;48;48;4.0;0.3;SEM_GENERO;Capaz de copiar o código genético de um inimigo para se transformar instantaneamente em uma cópia exata dele.
+133;Eevee;NORMAL;55;50;6.5;0.3;MACHO|FEMEA;Seu código genético é irregular. Pode sofrer mutações se for exposto à radiação de pedras elementais.
+134;Vaporeon;AGUA;65;60;29.0;1.0;MACHO|FEMEA;Vive próximo à água. Sua longa cauda termina em uma barbatana que muitas vezes é confundida com a de uma sereia.
+135;Jolteon;ELETRICO;65;60;24.5;0.8;MACHO|FEMEA;Acumula íons negativos na atmosfera para disparar raios de dez mil volts.
+136;Flareon;FOGO;130;60;25.0;0.9;MACHO|FEMEA;Ao armazenar energia térmica no corpo, sua temperatura pode disparar para mais de oitocentos graus Celsius.
+137;Porygon;NORMAL;60;70;36.5;0.8;SEM_GENERO;Um Pokémon composto inteiramente por código de programação. É capaz de se mover livremente no ciberespaço.
+138;Omanyte;PEDRA|AGUA;40;100;7.5;0.4;MACHO|FEMEA;Embora extinto há muito tempo, em raras ocasiões pode ser ressuscitado geneticamente a partir de fósseis.
+139;Omastar;PEDRA|AGUA;60;125;35.0;1.0;MACHO|FEMEA;Um Pokémon pré-histórico que morreu quando sua concha pesada impediu que alcançasse suas presas.
+140;Kabuto;PEDRA|AGUA;80;90;11.5;0.5;MACHO|FEMEA;Um Pokémon ressuscitado a partir de um fóssil encontrado no que antes era o fundo do oceano há eras.
+141;Kabutops;PEDRA|AGUA;115;105;40.5;1.3;MACHO|FEMEA;Sua forma esguia é perfeita para nadar. Corta a presa com suas garras e drena seus fluidos corporais.
+142;Aerodactyl;PEDRA|VOADOR;105;65;59.0;1.8;MACHO|FEMEA;Um Pokémon pré-histórico feroz que ataca a garganta do inimigo com suas presas serrilhadas.
+143;Snorlax;NORMAL;110;65;460.0;2.1;MACHO|FEMEA;Muito preguiçoso. Apenas come e dorme. À medida que seu corpo volumoso cresce, torna-se cada vez mais sonolento.
+144;Articuno;GELO|VOADOR;85;100;55.4;1.7;SEM_GENERO;Uma ave Pokémon lendária que dizem aparecer para pessoas condenadas perdidas em montanhas geladas.
+145;Zapdos;ELETRICO|VOADOR;90;85;52.6;1.6;SEM_GENERO;Uma ave Pokémon lendária que dizem emergir das nuvens enquanto lança enormes relâmpagos.
+146;Moltres;FOGO|VOADOR;100;90;60.0;2.0;SEM_GENERO;Conhecido como a lendária ave de fogo. Cada bater de suas asas cria um clarão deslumbrante de chamas.
+147;Dratini;DRAGAO;64;45;3.3;1.8;MACHO|FEMEA;Por muito tempo considerado um Pokémon mítico até que uma pequena colônia foi descoberta sob a água.
+148;Dragonair;DRAGAO;84;65;16.5;4.0;MACHO|FEMEA;Um Pokémon místico que exala uma aura suave. Tem a capacidade de alterar as condições climáticas.
+149;Dragonite;DRAGAO|VOADOR;134;95;210.0;2.2;MACHO|FEMEA;Um Pokémon marinho raramente visto. Dizem que sua inteligência rivaliza com a dos seres humanos.
+150;Mewtwo;PSIQUICO;110;90;122.0;2.0;SEM_GENERO;Foi criado por um cientista após anos de terríveis experimentos de recombinação genética e engenharia de DNA.
+151;Mew;PSIQUICO;100;100;4.0;0.4;SEM_GENERO;Tão raro que ainda é considerado uma miragem por muitos especialistas. Apenas poucas pessoas no mundo o viram.

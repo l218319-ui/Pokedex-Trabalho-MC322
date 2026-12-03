@@ -6,3 +6,10 @@ build
 
 # Ignore Kotlin plugin data
 .kotlin
+
+# Ignore IDE compiled output
+bin/
+app/bin/
+
+# Ignore local trainer save file generated at runtime
+colecao.csv

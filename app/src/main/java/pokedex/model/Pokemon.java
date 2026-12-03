@@ -12,7 +12,7 @@ import java.util.Set;
  * <p>
  * Define atributos comuns, validações de integridade no construtor, encapsulamento
  * estrito com cópias defensivas e contratos abstratos para especialização nas subclasses
- * (como {@code PokemonDesconhecido} no catálogo e {@code PokemonCapturado} na coleção).
+ * (como {@code PokemonDesconhecido} no catálogo e {@code PokemonConhecido} na coleção).
  * </p>
  */
 public abstract class Pokemon implements Comparable<Pokemon> {
